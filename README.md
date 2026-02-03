@@ -1,8 +1,5 @@
-Got it — since I can’t fetch the README directly from GitHub right now, I’ll create a **clean, professional README.md** for your **AUTOMATION-TWITTER-BOT** based on what such a project typically includes.
 
-Here’s the complete text you can copy into your `README.md` file:
 
----
 
 # AUTOMATION-TWITTER-BOT
 
