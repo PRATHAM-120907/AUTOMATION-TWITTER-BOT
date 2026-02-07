@@ -96,4 +96,3 @@ This project is licensed under the **MIT License** — feel free to use and modi
 
 ---
 
-If you want, I can also make a **more stylish version** of this README with badges, emojis, and example screenshots so your repo looks even more professional.
